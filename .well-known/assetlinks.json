@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.taqreeri.work",
+      "sha256_cert_fingerprints": [
+        "F0:96:88:AA:E5:6F:9C:A1:DC:3A:47:4A:05:45:4D:11:2A:59:64:72:F7:57:A7:3E:AE:5C:F4:3E:83:95:03:E9"
+      ]
+    }
+  }
+]
